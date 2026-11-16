@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="professions.js" defer></script>
+    <script src="results.js" defer></script>
+    <script src="myscriptsNew.js" defer></script>
+    <title>Document</title>
+</head>
+<header class="header">
+        <div class="header_nav">
+            <div class="SiteName">
+                <a class="SiteNameText" id="SiteNameId" onclick="exitTest()">ProfSim</a>
+            </div>
+            <ul class="header_list">
+                <li class="Header_list_item">
+                    <a href="../index.html" class="quiz-button">Simulaciju Catalogs</a>
+                </li>
+                <li class="Header_list_item">
+                    <a href="../index.html" class="quiz-button">Par Majaslapu</a>
+                </li>
+            </ul>
+            <a class="SmolStartTest" id="StartTest" onclick="startTest()">Sakt Testu</a>
+    </div>
+</header>
+<body>
+    <div class="TestBar is-hidden" id="testBar">
+        <button class="BackBtn" id="backBtn" type="button" onclick="goBack()" disabled>Atpakaļ</button>
+        <div class="ProgressTrack" id="progressBar" role="progressbar" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0">
+            <div class="ProgressFill" id="progressFill"></div>
+        </div>
+    </div>
+    <div class="Main-container" >
+        <P class="MainText" id="text">>>> Kaut kads teksts par saiti</P>
+    </div>
+    <div class="AnswerRow is-hidden" id="answers">
+        <div class="AnswerGroup">
+            <button class="AnswerBtn" onclick="answer(1)"><img src="images/1Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(2)"><img src="images/2Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(3)"><img src="images/3Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(4)"><img src="images/4Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(5)"><img src="images/5Rating.png" alt="" draggable="false"></button>
+        </div>
+        <div class="AnswerLabels"><span>Pilnīgi nepiekrītu</span><span>Pilnīgi piekrītu</span></div>
+    </div>
+    <section class="Results" id="results" hidden></section>
+</body>
+</html>

@@ -1,0 +1,382 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+.quiz-button {
+    display: inline-block;
+
+    color: white;
+    text-decoration: underline;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s ease-out;
+    font-family: "Montserrat", sans-serif;
+    margin-top: 5px;
+    font-style: normal;
+    font-size: large;
+    transform: scale(1);
+}
+
+.SmolStartTest {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-color: white;
+    outline-style: solid;
+    outline-color: white;
+    outline-width: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+    margin-bottom: 30px;
+    margin-top: 10px;
+    font-family: "Montserrat", sans-serif;
+    transition: opacity 0.2s ease;
+    opacity: 1;
+}
+.SmolStartTest:hover {
+    background-color: white;
+    color: black;
+}
+.SmolStartTest.disabled {
+    pointer-events: none;
+    opacity: 0;
+}
+.quiz-button:hover {
+    transform: scale(1.05);
+}
+
+.SiteName {
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: 1px;
+  font-weight: 500;
+  font-style: normal;
+  margin-right: 50px;
+  font-size: 30px;
+  text-align: center;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.SiteNameText {
+    text-decoration: none;
+    color: white;
+
+    transition: transform 1s ease;
+}
+
+.SiteNameText.centered {
+    transform: translateX(calc(50vw - 50% - 50px));
+}
+
+.header {
+    padding-left: 50px;
+    padding-right: 80px;
+}
+.header_nav {
+    display: flex;
+    justify-content: space-between;
+}
+.header_list {
+    display: flex;
+    list-style: none;
+    gap: 60px;
+    margin-right: 50px;
+}
+.Header_list_item {
+    transition: opacity 0.5s ease;
+    opacity: 1;
+}
+.Header_list_item.disabled {
+    pointer-events: none;
+    opacity: 0;
+}
+
+
+.blue-line {
+    width: 100%;
+    height: 4px;
+    background-color: #007BFF;
+    margin: 0;
+
+}
+
+.Main-container {
+    display: flex;
+    justify-content: left;
+
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-bottom: 100px;
+    
+}
+
+.hollow-square {
+    width: 90%;
+    max-width: 1000px;
+    height: 450px;
+    
+    background-color: transparent;
+    
+    border: 4px solid #007BFF;
+    border-radius: 8px;
+}
+
+body{
+    background-color: black;
+}
+
+.MainText{
+    color: rgb(234, 255, 234);
+    font-family: "Montserrat", sans-serif;
+    font-size: x-large;
+    white-space: pre-wrap;
+}
+.QuizButtons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+.BasicQuizButton{
+    padding: 12px 100px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-color: white;
+    outline-style: solid;
+    outline-color: white;
+    outline-width: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+    font-family: "Montserrat", sans-serif;
+    transition: opacity 0.2s ease;
+    opacity: 1;
+    display: inline-block;
+    width: 100%;             
+    max-width: 500px;        
+    box-sizing: border-box;  
+    text-align: center;
+  
+}
+.BasicQuizButton:hover {
+    background-color: white;
+    color: black;
+}
+
+.TestBar {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    max-width: 700px;
+    height: 40px;
+    margin: 10px auto 0;
+    padding: 0 20px;
+    transition: opacity 0.5s ease;
+}
+.TestBar.is-hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+.BackBtn {
+    flex: none;
+    padding: 6px 16px;
+    border: none;
+    outline: 3px solid white;
+    background-color: black;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s, opacity 0.2s ease;
+}
+.BackBtn:hover:not(:disabled) {
+    background-color: white;
+    color: black;
+}
+.BackBtn:disabled {
+    opacity: 0;
+    pointer-events: none;
+}
+.ProgressTrack {
+    flex: 1;
+    height: 8px;
+    background-color: #2b2b2b;
+}
+.ProgressFill {
+    width: 0;
+    height: 100%;
+    background-color: rgb(234, 255, 234);
+    transition: width 0.4s ease;
+}
+
+.Main-container {
+    min-height: 150px;
+    margin-top: 0;
+    margin-bottom: 30px;
+    margin-right: 50px;
+}
+
+.AnswerRow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    transition: opacity 0.3s ease;
+}
+.AnswerRow.is-hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+.AnswerGroup {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.AnswerBtn {
+    width: 92px;
+    height: 92px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid white;
+    background-color: black;
+    cursor: pointer;
+    transition: transform 0.2s ease-out, background 0.2s ease;
+}
+.AnswerBtn img {
+    width: 68px;
+    height: 68px;
+    display: block;
+}
+.AnswerBtn:hover {
+    transform: scale(1.06);
+}
+.AnswerBtn.selected {
+    transform: scale(1.06);
+}
+.AnswerBtn:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+.AnswerLabels {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: rgb(234, 255, 234);
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+}
+@media (max-width: 640px) {
+    .AnswerGroup { gap: 14px; }
+    .AnswerBtn { width: 62px; height: 62px; }
+    .AnswerBtn img { width: 44px; height: 44px; }
+    .Main-container { margin-left: 20px; margin-right: 20px; }
+    .TestBar { gap: 14px; }
+}
+
+/* ---- Rezultāti ---- */
+.AnswerRow[hidden] { display: none; }
+.Main-container.compact { min-height: 0; }
+
+.Results {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 50px 60px;
+    font-family: "Montserrat", sans-serif;
+    color: white;
+}
+.ResultsTitle {
+    margin: 10px 0 18px;
+    font-size: 24px;
+    color: rgb(234, 255, 234);
+}
+.ScoresLine {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    margin-bottom: 30px;
+    font-size: 14px;
+    color: rgb(234, 255, 234);
+}
+.ProfGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+.ProfCard {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 22px;
+    border: 3px solid white;
+    background-color: black;
+}
+.ProfCardTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+}
+.ProfName {
+    margin: 0;
+    font-size: 20px;
+}
+.ProfMatch {
+    font-weight: bold;
+    color: rgb(234, 255, 234);
+}
+.ProfCode {
+    display: flex;
+    gap: 6px;
+}
+.ProfLetter {
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    border: 2px solid white;
+    font-size: 14px;
+    font-weight: bold;
+}
+.ProfSalary {
+    margin: 0;
+    font-size: 15px;
+    font-weight: bold;
+}
+.ProfDesc {
+    margin: 0;
+    flex: 1;
+    font-size: 15px;
+    line-height: 1.5;
+}
+.ProfSimBtn {
+    align-self: flex-start;
+    padding: 10px 18px;
+    border: 2px solid white;
+    background-color: black;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+.ProfSimBtn:hover:not(:disabled) {
+    background-color: white;
+    color: black;
+}
+.ProfSimBtn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+@media (max-width: 640px) {
+    .Results { padding: 0 20px 40px; }
+}
