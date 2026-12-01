@@ -10,7 +10,7 @@ const answersBox = document.getElementById('answers');
 const answerButtons = document.querySelectorAll('.AnswerBtn');
 const menuItems = document.querySelectorAll('.Header_list_item');
 
-const mainText = "Kaut kads teksts par saiti";
+const mainText = "Vai jūs zinājāt kā tikai 40% Latvijas vidējās izglītības jauniešu ir pārliecināti par savu nākotnes karjeru?";
 const PREFIX = ">>> ";
 
 
