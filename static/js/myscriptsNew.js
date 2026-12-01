@@ -14,7 +14,7 @@ const mainText = "Kaut kads teksts par saiti";
 const PREFIX = ">>> ";
 
 
-const questions = [
+const questions1 = [
     { cat: "R", text: "Man patīk praktiski darboties, remontēt vai veidot lietas ar savām rokām." },
     { cat: "R", text: "Es labprāt izvēlētos darbu, kurā nepieciešams darboties ar instrumentiem vai iekārtām" },
     { cat: "R", text: "Man patīk strādāt ārā, dabā vai tur, kur nepieciešams fiziski darboties." },
@@ -45,7 +45,9 @@ const questions = [
     { cat: "C", text: "Es dodu priekšroku skaidri noteiktiem darba uzdevumiem, instrukcijām un iepriekš izplānotam darba procesam." },
     { cat: "C", text: "Man patīk strādāt ar tabulām, datiem un dokumentiem, kur svarīga ir precizitāte." }
 ];
-
+const questions = [
+    { cat: "C", text: "Man patīk strādāt ar tabulām, datiem un dokumentiem, kur svarīga ir precizitāte." }
+];
 const letters = ["R", "I", "A", "S", "E", "C"];
 
 const categoryNames = {

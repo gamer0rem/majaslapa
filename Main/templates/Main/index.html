@@ -1,12 +1,15 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <script src="professions.js" defer></script>
-    <script src="results.js" defer></script>
-    <script src="myscriptsNew.js" defer></script>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <script src="{% static 'js/professions.js' %}" defer></script>
+    
+    <script src="{% static 'js/results.js' %}" defer></script>
+    <script src="{% static 'js/myscriptsNew.js' %}" defer></script>
+    
     <title>Document</title>
 </head>
 <header class="header">
@@ -37,11 +40,11 @@
     </div>
     <div class="AnswerRow is-hidden" id="answers">
         <div class="AnswerGroup">
-            <button class="AnswerBtn" onclick="answer(1)"><img src="images/1Rating.png" alt="" draggable="false"></button>
-            <button class="AnswerBtn" onclick="answer(2)"><img src="images/2Rating.png" alt="" draggable="false"></button>
-            <button class="AnswerBtn" onclick="answer(3)"><img src="images/3Rating.png" alt="" draggable="false"></button>
-            <button class="AnswerBtn" onclick="answer(4)"><img src="images/4Rating.png" alt="" draggable="false"></button>
-            <button class="AnswerBtn" onclick="answer(5)"><img src="images/5Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(1)"><img src="/static/images/1Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(2)"><img src="/static/images/2Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(3)"><img src="/static/images/3Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(4)"><img src="/static/images/4Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(5)"><img src="/static/images/5Rating.png" alt="" draggable="false"></button>
         </div>
         <div class="AnswerLabels"><span>Pilnīgi nepiekrītu</span><span>Pilnīgi piekrītu</span></div>
     </div>
