@@ -14,7 +14,7 @@ const professions = [
         id: "grafiskais-dizainers",
         name: "Grafiskais dizainers",
         riasec: "AEI",
-        salary: [-20, 25000],
+        salary: [800, 2500],
         description: "graf. dizainera apraksts",
         simulation: "simulacija1"
     }
