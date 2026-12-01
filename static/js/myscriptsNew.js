@@ -46,6 +46,11 @@ const questions1 = [
     { cat: "C", text: "Man patīk strādāt ar tabulām, datiem un dokumentiem, kur svarīga ir precizitāte." }
 ];
 const questions = [
+    { cat: "E", text: "Man patīk uzņemties iniciatīvu, vadīt citus un pārliecināt cilvēkus par savām idejām." },
+    { cat: "S", text: "Es vēlētos darbu, kurā varu sadarboties ar cilvēkiem, palīdzēt viņiem attīstīties un veicināt viņu izaugsmi." },
+    { cat: "A", text: "Man patīk zīmēt, rakstīt, fotografēt vai izpausties radoši." },
+    { cat: "I", text: "Man patīk pētīt, analizēt informāciju un meklēt atbildes uz visdažādākajiem jautājumiem." },
+    { cat: "R", text: "Man patīk praktiski darboties, remontēt vai veidot lietas ar savām rokām." },
     { cat: "C", text: "Man patīk strādāt ar tabulām, datiem un dokumentiem, kur svarīga ir precizitāte." }
 ];
 const letters = ["R", "I", "A", "S", "E", "C"];
