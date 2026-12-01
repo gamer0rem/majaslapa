@@ -17,8 +17,9 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 
-from .views import home
+from .views import home, simulacija1
 
 urlpatterns = [
 	path('', home, name='home'),
+	path('simulacija1', simulacija1, name='simulacija1'),
 ]

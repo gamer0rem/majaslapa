@@ -16,6 +16,6 @@ const professions = [
         riasec: "AEI",
         salary: [-20, 25000],
         description: "graf. dizainera apraksts",
-        simulation: ""
+        simulation: "simulacija1"
     }
 ];

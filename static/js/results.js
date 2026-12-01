@@ -28,8 +28,13 @@ function calculateMatch(profession, scores) {
     return Math.round(got / max * 100);
 }
 
+// simulacija1
 function startSimulation(id) {
     console.log("Simulācija: " + id);
+    if (id == "grafiskais-dizainers") {
+        window.location.pathname = "/simulacija1";
+    }
+
 }
 
 function buildCardHtml(p) {
