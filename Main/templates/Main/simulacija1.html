@@ -90,9 +90,19 @@ body {
 	text-align: center;
 	z-index: 1;
 }
-		</style>
+		@media (max-width: 768px), (max-height: 500px) {
+    #status-notice {
+        max-height: 75dvh;
+        overflow: auto;
+        overflow-wrap: anywhere;
+        margin: 0 1rem;
+    }
+    #status-progress { width: 80%; }
+    #canvas { max-width: 100vw; max-height: 100dvh; }
+}
+</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="static/simulacijas/simulacija_1/Index.icon.png" />
-<link rel="apple-touch-icon" href="Index.apple-touch-icon.png"/>
+<link rel="apple-touch-icon" href="static/simulacijas/simulacija_1/Index.apple-touch-icon.png"/>
 
 	</head>
 	<body>
@@ -110,7 +120,7 @@ body {
 			<div id="status-notice"></div>
 		</div>
 
-		<script src="{% static 'simulacijas\simulacija_1\Index.js' %}"></script>
+		<script src="{% static 'simulacijas/simulacija_1/Index.js' %}"></script>
 		<script>
 const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"Index","experimentalVK":false,"fileSizes":{"Index.pck":445352,"Index.wasm":37902138},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;

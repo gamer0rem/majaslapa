@@ -1,6 +1,6 @@
 {% load static %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="lv">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,6 +12,7 @@
     
     <title>Document</title>
 </head>
+<body>
 <header class="header">
         <div class="header_nav">
             <div class="SiteName">
@@ -19,35 +20,59 @@
             </div>
             <ul class="header_list">
                 <li class="Header_list_item">
-                    <a href="../index.html" class="quiz-button">Simulaciju Catalogs</a>
+                    <button type="button" class="quiz-button" onclick="showCatalog()">Simulāciju katalogs</button>
                 </li>
                 <li class="Header_list_item">
-                    <a href="../index.html" class="quiz-button">Par Majaslapu</a>
+                    <button type="button" class="quiz-button" onclick="showAbout()">Par mājaslapu</button>
                 </li>
             </ul>
-            <a class="SmolStartTest" id="StartTest" onclick="startTest()">Sakt Testu</a>
+            <a class="SmolStartTest" id="StartTest" onclick="startTest()">Sākt testu</a>
     </div>
 </header>
-<body>
+<main class="PageViews">
+    <div id="homeContent">
     <div class="TestBar is-hidden" id="testBar">
         <button class="BackBtn" id="backBtn" type="button" onclick="goBack()" disabled>Atpakaļ</button>
-        <div class="ProgressTrack" id="progressBar" role="progressbar" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0">
+        <div class="ProgressTrack" id="progressBar" role="progressbar" aria-valuemin="0" aria-valuemax="24" aria-label="Testa norise" aria-valuenow="0">
             <div class="ProgressFill" id="progressFill"></div>
         </div>
     </div>
     <div class="Main-container" >
-        <P class="MainText" id="text">>>> Vai jūs zinājāt kā tikai 40% Latvijas vidējās izglītības jauniešu ir pārliecināti par savu nākotnes karjeru?</P>
+        <p class="MainText" id="text">>>> Tikai 40 % aptaujāto jauniešu jūtas diezgan vai ļoti pārliecināti, ka spēj pieņemt lēmumus par savu nākotnes karjeru.</p>
+        <a id="factSource" href="https://fondsaugt.lv/wp-content/uploads/2026/01/KarjerasAptauja2025.pdf" target="_blank" rel="noopener">Avots: Karjeras aptauja 2025, fonds AUGT (PDF)</a>
+        <details id="dataNotice" hidden>
+            <summary>Datu avoti un licences</summary>
+            <p>Profesiju RIASEC kodi ir iegūti no O*NET OnLine, ko nodrošina ASV Darba departamenta Nodarbinātības un apmācības administrācija (USDOL/ETA).</p>
+            <p>Dati tiek izmantoti saskaņā ar Creative Commons Attribution 4.0 (CC BY 4.0) licenci.</p>
+            <p>Profesiju nosaukumi ir pielāgoti latviešu valodai. Karjeras testa jautājumus, rezultātu aprēķināšanas algoritmu un profesiju simulācijas patstāvīgi izstrādāja ProfSim autors.</p>
+            <p>O*NET® ir USDOL/ETA preču zīme. USDOL/ETA nav apstiprinājusi vai testējusi šo tīmekļa lietotni.</p>
+            <p>Datu avots: <a href="https://www.onetonline.org/" target="_blank" rel="noopener">https://www.onetonline.org/</a></p>
+            <p>Licence: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">https://creativecommons.org/licenses/by/4.0/</a></p>
+        </details>
     </div>
     <div class="AnswerRow is-hidden" id="answers">
         <div class="AnswerGroup">
-            <button class="AnswerBtn" onclick="answer(1)"><img src="/static/images/1Rating.png" alt="" draggable="false"></button>
-            <button class="AnswerBtn" onclick="answer(2)"><img src="/static/images/2Rating.png" alt="" draggable="false"></button>
-            <button class="AnswerBtn" onclick="answer(3)"><img src="/static/images/3Rating.png" alt="" draggable="false"></button>
-            <button class="AnswerBtn" onclick="answer(4)"><img src="/static/images/4Rating.png" alt="" draggable="false"></button>
-            <button class="AnswerBtn" onclick="answer(5)"><img src="/static/images/5Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(1)" aria-label="Pilnīgi nepiekrītu" title="Pilnīgi nepiekrītu"><img src="/static/images/1Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(2)" aria-label="Drīzāk nepiekrītu" title="Drīzāk nepiekrītu"><img src="/static/images/2Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(3)" aria-label="Ne piekrītu, ne nepiekrītu" title="Ne piekrītu, ne nepiekrītu"><img src="/static/images/3Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(4)" aria-label="Drīzāk piekrītu" title="Drīzāk piekrītu"><img src="/static/images/4Rating.png" alt="" draggable="false"></button>
+            <button class="AnswerBtn" onclick="answer(5)" aria-label="Pilnīgi piekrītu" title="Pilnīgi piekrītu"><img src="/static/images/5Rating.png" alt="" draggable="false"></button>
         </div>
         <div class="AnswerLabels"><span>Pilnīgi nepiekrītu</span><span>Pilnīgi piekrītu</span></div>
     </div>
+    <div id="testInfo" hidden>
+        <details>
+            <summary>Par testu</summary>
+            <p>ProfSim interešu aptaujā ir 24 apgalvojumi, kas veidoti, balstoties uz Džona Holanda RIASEC modeli. Katrai no sešām interešu jomām saskaita četru atbilžu punktus (4–20).</p>
+            <p>Aptauja vēl nav zinātniski validēta. ProfSim aprēķinātie atbilstības procenti palīdz izvēlēties profesijas, kuras izpētīt tuvāk.</p>
+        </details>
+    </div>
     <section class="Results" id="results" hidden></section>
+    </div>
+    <section class="Results Catalog" id="catalog" hidden>
+        <h1>Simulāciju katalogs</h1>
+        <div class="ProfGrid"></div>
+    </section>
+</main>
 </body>
 </html>
